@@ -34,5 +34,5 @@
  - [Mise en place d'un serveur](blabla)
  - [Architecture du projet](blabla)
  - [Internationalisation](blabla)
- - [Gestion des urls en JavaScript](blabla)
+ - [Gestion des urls en JavaScript](Gestion-URL-en-JavaScript)
 
