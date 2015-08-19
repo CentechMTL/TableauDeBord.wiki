@@ -1,3 +1,3 @@
-# Ajouter une compagnie
-# Ajouter un fondateur
-# Ajouter un mentor
+[Ajouter une compagnie](blabla)
+[Ajouter un fondateur](blabla)
+[Ajouter un mentor](blabla)
