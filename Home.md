@@ -6,7 +6,7 @@
   - [Modifier ma compagnie](Compagnies)
   - [Gérer mes expérimentations clientèle](blabla)
   - [Gérer mon canevas de modèle d'affaire](blabla)
-  - [Gérer mes finances](blabla)
+  - [Gérer mes finances](Finances)
   - [Utiliser le kanboard](blabla)
  - Mentors
   - [Modifier mon profil](Modifier-son-profil)
@@ -16,9 +16,12 @@
 #### Documentation administrateur : 
  - [Modifier son mot de passe administrateur](Modifier-son-mot-de-passe)
  - [Ajouter un nouveau status de compagnie](Status)
+
  - [Gérer les compagnies](Compagnies)
  - [Gérer les fondateurs](Fondateurs)
  - [Gérer les mentors](Mentors)
+
+ - [Utiliser le système de finances](Finances)
  - [Utiliser le système de KPI](KPI)
 
 #### Documentation développeur : 
