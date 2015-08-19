@@ -1,4 +1,6 @@
-La gestion des URL en JavaScript n'est pas couvert pas Django. Voici donc la manière d'opérer en cas de besoin.
+La gestion des URLs en JavaScript n'est pas couvert par Django. Voici donc la manière d'opérer en cas de besoin.
+
+***
 
 ### Cas d'une URL dans un code JavaScript situé dans un template
 
@@ -6,6 +8,7 @@ Ce cas est le plus simple a traité puisqu'il peut se résoudre avec le moteur d
 
 `{% url 'nameSpaceOfApplication:nameOfTheView' %}`
 
+***
 
 ### Cas d'une URL dans un code JavaScript
 
