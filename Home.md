@@ -1,7 +1,7 @@
 #### Documentation utilisateur : 
 
  - Fondateurs
-  - [Modifier mon profil](blabla)
+  - [Modifier mon profil](Modifier-son-profil)
   - [Modifier ma compagnie](blabla)
   - [Gérer mes expérimentations clientèle](blabla)
   - [Gérer mon canevas de modèle d'affaire](blabla)
