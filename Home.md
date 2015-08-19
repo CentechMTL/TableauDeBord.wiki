@@ -17,7 +17,7 @@
  - [Gérer les compagnies](Compagnies)
  - [Gérer les fondateurs](Fondateurs)
  - [Gérer les mentors](Mentors)
- - [Utiliser le système de KPI](blabla)
+ - [Utiliser le système de KPI](KPI)
 
 #### Documentation développeur : 
 
