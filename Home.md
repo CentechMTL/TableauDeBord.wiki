@@ -32,4 +32,5 @@
 
  - [Internationalisation](https://docs.djangoproject.com/fr/1.8/topics/i18n/translation/)
  - [Gestion des urls en JavaScript](Gestion-URL-en-JavaScript)
-
+ - Lancement des tests avec [Travis-CI](https://travis-ci.org/)
+ - Couverture des tests avec [Coveralls](https://coveralls.io/)
