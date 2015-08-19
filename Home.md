@@ -8,7 +8,7 @@
   - [Gérer mes finances](blabla)
   - [Utiliser le kanboard](blabla)
  - Mentors
-  - [Modifier mon profil](blabla)
+  - [Modifier mon profil](Modifier-son-profil)
   - [Utiliser le kanboard](blabla)
 
 #### Documentation administrateur : 
