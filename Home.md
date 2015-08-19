@@ -8,7 +8,7 @@
 #### Documentation administrateur : 
 
  - [Ajouter un nouveau status de compagnie](blabla)
- - [Gérer les compagnies](blabla)
+ - [Gérer les compagnies](Compagnies)
  - [Gérer les fondateurs](blabla)
  - [Gérer les mentors](blabla)
  - [Utiliser le système de KPI](blabla)
