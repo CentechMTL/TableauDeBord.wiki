@@ -2,6 +2,7 @@
 
  - Fondateurs
   - [Modifier mon profil](Modifier-son-profil)
+  - [Modifier son mot de passe](Modifier-son-mot-de-passe)
   - [Modifier ma compagnie](blabla)
   - [Gérer mes expérimentations clientèle](blabla)
   - [Gérer mon canevas de modèle d'affaire](blabla)
@@ -9,10 +10,11 @@
   - [Utiliser le kanboard](blabla)
  - Mentors
   - [Modifier mon profil](Modifier-son-profil)
+  - [Modifier son mot de passe](Modifier-son-mot-de-passe)
   - [Utiliser le kanboard](blabla)
 
 #### Documentation administrateur : 
-
+ - [Modifier son mot de passe administrateur](Modifier-son-mot-de-passe)
  - [Ajouter un nouveau status de compagnie](Status)
  - [Gérer les compagnies](Compagnies)
  - [Gérer les fondateurs](Fondateurs)
