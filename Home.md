@@ -7,7 +7,7 @@
 
 #### Documentation administrateur : 
 
- - [Ajouter un nouveau status de compagnie](blabla)
+ - [Ajouter un nouveau status de compagnie](Status)
  - [Gérer les compagnies](Compagnies)
  - [Gérer les fondateurs](Fondateurs)
  - [Gérer les mentors](Mentors)
