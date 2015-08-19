@@ -32,7 +32,6 @@
 #### Documentation développeur : 
 
  - [Mise en place d'un serveur](blabla)
- - [Architecture du projet](blabla)
  - [Internationalisation](https://docs.djangoproject.com/fr/1.8/topics/i18n/translation/)
  - [Gestion des urls en JavaScript](Gestion-URL-en-JavaScript)
 
