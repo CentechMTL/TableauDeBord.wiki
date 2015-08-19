@@ -1,11 +1,15 @@
 #### Documentation utilisateur : 
 
- - [Modifier mon profil](blabla)
- - [Modifier ma compagnie](blabla)
- - [Gérer mes expérimentations clientèle](blabla)
- - [Gérer mon canevas de modèle d'affaire](blabla)
- - [Gérer mes finances](blabla)
- - [Utiliser le kanboard](blabla)
+ - Fondateurs
+  - [Modifier mon profil](blabla)
+  - [Modifier ma compagnie](blabla)
+  - [Gérer mes expérimentations clientèle](blabla)
+  - [Gérer mon canevas de modèle d'affaire](blabla)
+  - [Gérer mes finances](blabla)
+  - [Utiliser le kanboard](blabla)
+ - Mentors
+  - [Modifier mon profil](blabla)
+  - [Utiliser le kanboard](blabla)
 
 #### Documentation administrateur : 
 
