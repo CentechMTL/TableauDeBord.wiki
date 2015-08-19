@@ -3,7 +3,7 @@
  - Fondateurs
   - [Modifier mon profil](Modifier-son-profil)
   - [Modifier son mot de passe](Modifier-son-mot-de-passe)
-  - [Modifier ma compagnie](blabla)
+  - [Modifier ma compagnie](Compagnies)
   - [Gérer mes expérimentations clientèle](blabla)
   - [Gérer mon canevas de modèle d'affaire](blabla)
   - [Gérer mes finances](blabla)
