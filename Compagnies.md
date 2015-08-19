@@ -17,14 +17,14 @@ Pour ce faire :
 
 #### Modifier une compagnies
 
-La modification d'une compagnie au tableau de bord n'est possible qu'en tant qu'**administrateur**. 
-
 Pour ce faire :
 
-1. Connectez vous au tableau de bord avec vos identifiant administrateur
-2. Rendez-vous dans votre l'onglet "Compagnies" du menu principal
-3. Faite une recherche si nécessaire et sélectionner la compagnie que vous voulez modifier
-4. Cliquer sur le bouton "Modifier cette compagnie" situé en haut de page
-5. Modifier les champs de données que vous voulez mettre à jour
-6. Enregistrer la compagnie grâce au bouton "Enregister" en bas de page
-
+ - Connectez vous au tableau de bord avec vos identifiant
+ - Si vous êtes l'un des fondateurs :
+  - Rendez-vous dans l'onglet "Présentation" du menu principal
+ - Sinon :
+  - Rendez-vous dans votre l'onglet "Compagnies" du menu principal
+  - Faite une recherche si nécessaire et sélectionner la compagnie que vous voulez modifier
+  - Cliquer sur le bouton "Modifier cette compagnie" situé en haut de page
+ - Modifier les champs de données que vous voulez mettre à jour
+ - Enregistrer la compagnie grâce au bouton "Enregister" en bas de page
