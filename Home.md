@@ -1,5 +1,7 @@
 #### Documentation utilisateur : 
 
+ - [Modifier mon profil](blabla)
+ - [Modifier ma compagnie](blabla)
  - [Gérer mes expérimentations clientèle](blabla)
  - [Gérer mon canevas de modèle d'affaire](blabla)
  - [Gérer mes finances](blabla)
