@@ -7,11 +7,11 @@
   - [Gérer mes expérimentations clientèle](blabla)
   - [Gérer mon canevas de modèle d'affaire](blabla)
   - [Gérer mes finances](Finances)
-  - [Utiliser le kanboard](blabla)
+  - [Utiliser le kanboard](Kanboard)
  - Mentors
   - [Modifier mon profil](Modifier-son-profil)
   - [Modifier son mot de passe](Modifier-son-mot-de-passe)
-  - [Utiliser le kanboard](blabla)
+  - [Utiliser le kanboard](Kanboard)
 
 ***
 
@@ -24,6 +24,7 @@
   - [Gérer les fondateurs](Fondateurs)
   - [Gérer les mentors](Mentors)
  - Gestion des fonctionnalitées 
+  - [Utiliser le kanboard](Kanboard)
   - [Utiliser le système de finances](Finances)
   - [Utiliser le système de KPI](KPI)
 
