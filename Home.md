@@ -13,17 +13,21 @@
   - [Modifier son mot de passe](Modifier-son-mot-de-passe)
   - [Utiliser le kanboard](blabla)
 
+***
+
 #### Documentation administrateur : 
- - [Modifier son mot de passe administrateur](Modifier-son-mot-de-passe)
- - [Ajouter un nouveau status de compagnie](Status)
+ - Gestion du compte
+  - [Modifier son mot de passe administrateur](Modifier-son-mot-de-passe)
+  - [Ajouter un nouveau status de compagnie](Status)
+ - Gestion des entités
+  - [Gérer les compagnies](Compagnies)
+  - [Gérer les fondateurs](Fondateurs)
+  - [Gérer les mentors](Mentors)
+ - Gestion des fonctionnalitées 
+  - [Utiliser le système de finances](Finances)
+  - [Utiliser le système de KPI](KPI)
 
-
- - [Gérer les compagnies](Compagnies)
- - [Gérer les fondateurs](Fondateurs)
- - [Gérer les mentors](Mentors)
-
- - [Utiliser le système de finances](Finances)
- - [Utiliser le système de KPI](KPI)
+***
 
 #### Documentation développeur : 
 
