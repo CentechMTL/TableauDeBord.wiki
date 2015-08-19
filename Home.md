@@ -9,8 +9,8 @@
 
  - [Ajouter un nouveau status de compagnie](blabla)
  - [Gérer les compagnies](Compagnies)
- - [Gérer les fondateurs](blabla)
- - [Gérer les mentors](blabla)
+ - [Gérer les fondateurs](Fondateurs)
+ - [Gérer les mentors](Mentors)
  - [Utiliser le système de KPI](blabla)
 
 #### Documentation développeur : 
