@@ -28,6 +28,11 @@
 
 ***
 
+#### Documentation staff : 
+ - Créer un nouvel administrateur [à venir]
+
+***
+
 #### Documentation développeur : 
 
  - [Internationalisation](https://docs.djangoproject.com/fr/1.8/topics/i18n/translation/)
